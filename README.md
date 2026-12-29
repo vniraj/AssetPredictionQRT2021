@@ -49,8 +49,8 @@ Each row adds one step to the row above it.
 Python 3.10 or later.
 
 ```bash
-git clone https://github.com/vniraj/qrt-2021.git
-cd qrt-2021
+git clone https://github.com/vniraj/AssetPredictionQRT2021.git
+cd AssetPredictionQRT2021
 pip install -e .
 ```
 
