@@ -1,0 +1,17 @@
+# Challenge data and submissions are not redistributed
+/data/*
+!/data/README.md
+*.csv
+*.zip
+
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+.vscode/
+.idea/
