@@ -26,24 +26,14 @@ small and noisy. Each step below adds structure or shrinkage to cope with that.
 
 ## Results
 
-Each row adds one step to the row above it.
+The final model has a cross-validated score of **0.753**.
 
-| Model | CV score | Public score |
-|---|---|---|
-| Best number of correlates per target | 0.7384 | 0.7390 |
-| Elastic net | 0.7443 | |
-| + sector averages | 0.7452 | 0.7461 |
-| + day scaling and linked targets | 0.7464 | |
-| + similar days, by directly shared gaps | 0.7513 | 0.7510 |
-| + chains between similar days (this library) | 0.7529 | not submitted |
-
-- CV is 5-fold and split by day. All scalings that involve the targets use the fitting
-  days only.
-- From the elastic net onwards, the score is the best of a few penalty strengths on the
-  same folds, and other settings were tuned on the same days. Expect it to be slightly
+- Cross-validation is 5-fold and split by day. All scalings that involve the targets
+  use the fitting days only.
+- The settings were tuned on the same days, so expect the score to be slightly
   optimistic.
-- Rows above the last come from earlier versions of the code that are not included here.
 
+## Data
 
 The challenge data is not included. Download it from the challenge page (free account
 needed) and place it in `data/` as described in [data/README.md](data/README.md).
