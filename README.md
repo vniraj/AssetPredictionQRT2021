@@ -44,33 +44,11 @@ Each row adds one step to the row above it.
   optimistic.
 - Rows above the last come from earlier versions of the code that are not included here.
 
-## Installation
-
-Python 3.10 or later.
-
-```bash
-git clone https://github.com/vniraj/AssetPredictionQRT2021.git
-cd AssetPredictionQRT2021
-pip install -e .
-```
 
 The challenge data is not included. Download it from the challenge page (free account
 needed) and place it in `data/` as described in [data/README.md](data/README.md).
 
 ## Usage
-
-### Command line
-
-```bash
-qrt2021 cv                                 # score each penalty strength
-qrt2021 cv --baseline                      # also score a simple baseline
-qrt2021 predict --output submission.csv    # choose the penalty, refit, predict
-qrt2021 predict --alphas 0.12              # skip the search
-```
-
-Use `--data PATH` if the files are somewhere else, and `--help` for all options.
-
-### Python
 
 ```python
 from qrt2021 import ModelConfig, PeriodAwareElasticNet, load_dataset
