@@ -24,14 +24,6 @@ small and noisy. Each step below adds structure or shrinkage to cope with that.
 4. **Link the targets** by pulling predictions towards the main common movements of the
    liquid assets.
 
-## Results
-
-The final model has a cross-validated score of **0.753**.
-
-- Cross-validation is 5-fold and split by day. All scalings that involve the targets
-  use the fitting days only.
-- The settings were tuned on the same days, so expect the score to be slightly
-  optimistic.
 
 ## Data
 
