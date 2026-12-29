@@ -112,3 +112,7 @@ tests/               run on small synthetic data, no download needed
 pip install -e ".[dev]"
 pytest
 ```
+
+## License
+
+[MIT](LICENSE). The challenge data is not covered by this license.
